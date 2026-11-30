@@ -178,6 +178,9 @@ export default function ManCampHome() {
       {/* The Preachers */}
       <PreachersSection />
 
+      {/* Grand Prize Giveaway */}
+      <GrandPrizeSection />
+
       {/* What is Man Camp */}
       <MountainRidge className="text-pine bg-parchment" />
       <section className="bg-pine text-canvas pb-20 pt-10">
