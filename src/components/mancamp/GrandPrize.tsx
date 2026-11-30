@@ -28,7 +28,7 @@ const FOUNDERS = {
   photo:
     "https://assets.basspro.com/image/upload/b_rgb:FFFFFF,c_pad,dpr_1.0,f_auto,h_500,q_auto,w_800/c_pad,h_500,w_800/v1/ProductImages/450/master1_101746026_main?pgw=1",
   name: "Savage Axis 2 Pro Midnight XP",
-  subtitle: "Bolt Action Rifle and Scope Combo",
+  subtitle: ".308 Winchester • Rifle and Scope Combo",
   intro:
     "On Founder’s Night, when Pastor Josh Lehman, the man who started Man Camp, returns to preach, one man will take home this ready to hunt rifle and scope package.",
   features: [
