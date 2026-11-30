@@ -206,10 +206,15 @@ export function GrandPrizeSection() {
         {/* More Giveaways */}
         <SubHeading eyebrow="Throughout the Weekend" title="More Giveaways" />
         <div className="grid sm:grid-cols-2 gap-6 lg:gap-8">
-          {MORE.map((g) => (
+          {MORE.map((g, i) => (
             <div
               key={g.name}
-              className="bg-canvas rounded-sm border-2 border-bark/15 shadow-md overflow-hidden flex flex-col"
+              className={`bg-canvas rounded-sm border-2 border-bark/15 shadow-md overflow-hidden flex flex-col ${
+                // When the count is odd, center the last card under the others.
+                MORE.length % 2 === 1 && i === MORE.length - 1
+                  ? "sm:col-span-2 sm:justify-self-center sm:w-[calc(50%-0.75rem)] lg:w-[calc(50%-1rem)]"
+                  : ""
+              }`}
             >
               <div className="bg-white aspect-[4/3] flex items-center justify-center p-4 border-b-4 border-ember">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
