@@ -44,6 +44,22 @@ export function XDiamond({ className = "w-16 h-auto", title }: { className?: str
   );
 }
 
+// The big red X from the new Man Camp X logo, traced from the logo itself, with its
+// light outline. Made for dark green backgrounds (the gap inside the outline is dark green).
+// "className" sets the size (e.g. "h-12 w-auto").
+const X_MARK_PATH =
+  "M23.0 19.2 L22.0 23.5 L24.0 27.5 L33.5 29.8 L78.0 81.2 L82.0 90.5 L78.0 94.2 L77.0 100.5 L35.0 149.5 L31.5 153.0 L24.2 154.0 L19.0 159.2 L19.2 165.8 L75.5 165.8 L76.8 161.2 L68.8 151.5 L68.8 148.2 L101.2 110.8 L106.0 114.2 L134.0 149.2 L125.0 161.2 L126.2 165.8 L183.8 165.5 L183.8 159.2 L178.5 154.0 L170.2 153.0 L128.8 104.5 L125.8 96.2 L120.8 90.5 L124.8 85.5 L124.8 82.2 L171.2 29.8 L178.5 28.8 L181.8 25.5 L181.5 19.0 L128.2 19.0 L127.0 23.5 L134.0 30.2 L134.0 32.5 L102.5 70.0 L69.8 31.5 L76.8 23.5 L75.5 19.0 Z";
+
+export function XMark({ className = "h-12 w-auto" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 203 185" className={className} aria-hidden="true">
+      <path d={X_MARK_PATH} fill="none" stroke="#eaebec" strokeWidth="20" strokeLinejoin="miter" strokeMiterlimit="10" />
+      <path d={X_MARK_PATH} fill="none" stroke="var(--color-pine)" strokeWidth="7" strokeLinejoin="miter" strokeMiterlimit="10" />
+      <path d={X_MARK_PATH} fill="#b73331" />
+    </svg>
+  );
+}
+
 // A simple pine tree mark.
 export function PineMark({ className = "w-8 h-8" }: { className?: string }) {
   return (
