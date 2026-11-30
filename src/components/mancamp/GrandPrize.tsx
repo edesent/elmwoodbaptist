@@ -153,7 +153,11 @@ export function GrandPrizeSection() {
                 <feColorMatrix
                   type="matrix"
                   values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -4.762 -4.762 -4.762 0 13.86"
+                  result="cut"
                 />
+                {/* Trim a hair off the edge so no white outline is left around the rifle. */}
+                <feMorphology in="cut" operator="erode" radius="0.75" result="trimmed" />
+                <feComposite in="cut" in2="trimmed" operator="in" />
               </filter>
             </svg>
             <div className="absolute inset-0" style={{ background: SPOTLIGHT }} aria-hidden="true" />
