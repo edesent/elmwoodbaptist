@@ -10,12 +10,12 @@ import { useState, type MouseEvent } from "react";
 const links = [
   { href: "/man-camp", label: "Home" },
   { href: "/man-camp/preachers", label: "Preachers" },
-  // Jumps straight to the Giveaways section on the home page.
-  { href: "/man-camp#grand-prize", label: "Giveaways", seal: true },
   { href: "/man-camp/schedule", label: "Schedule" },
   { href: "/man-camp/register", label: "Register" },
   { href: "/man-camp/photos", label: "Photos" },
   { href: "/man-camp/faq", label: "FAQ" },
+  // Jumps straight to the Giveaways section on the home page.
+  { href: "/man-camp#grand-prize", label: "Giveaways", seal: true },
 ];
 
 const STARBURST =
