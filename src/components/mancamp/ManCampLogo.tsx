@@ -25,7 +25,9 @@ export default function ManCampLogo({
       {LOGO_RECOLOR && (
         <svg width="0" height="0" className="absolute" aria-hidden="true">
           <filter id="mc-logo-light" x="0" y="0" width="1" height="1" colorInterpolationFilters="sRGB">
-            <feColorMatrix type="matrix" values={RECOLOR_MATRIX} />
+            <feColorMatrix type="matrix" values={RECOLOR_MATRIX} result="recolored" />
+            {/* Keep only what is inside the picture itself, so no thin line shows at its edges. */}
+            <feComposite in="recolored" in2="SourceGraphic" operator="in" />
           </filter>
         </svg>
       )}
