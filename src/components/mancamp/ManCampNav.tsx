@@ -89,6 +89,7 @@ export default function ManCampNav() {
             <Link
               key={l.href}
               href={l.href}
+              onClick={handleClick(l.href)}
               className={`relative font-display text-lg font-medium tracking-[0.12em] uppercase transition-colors border-b-2 pb-1 ${
                 l.seal ? "mr-7" : ""
               } ${
