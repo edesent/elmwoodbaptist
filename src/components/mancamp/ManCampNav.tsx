@@ -5,16 +5,41 @@ import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { XDiamond } from "@/components/mancamp/Outdoor";
 
+// seal: shows the red "WIN!" seal next to the link
 const links = [
   { href: "/man-camp", label: "Home" },
   { href: "/man-camp/preachers", label: "Preachers" },
   // Jumps straight to the Giveaways section on the home page.
-  { href: "/man-camp#grand-prize", label: "Giveaways" },
+  { href: "/man-camp#grand-prize", label: "Giveaways", seal: true },
   { href: "/man-camp/schedule", label: "Schedule" },
   { href: "/man-camp/register", label: "Register" },
   { href: "/man-camp/photos", label: "Photos" },
   { href: "/man-camp/faq", label: "FAQ" },
 ];
+
+const STARBURST =
+  "50.0,0.0 58.0,9.8 69.1,3.8 72.8,15.9 85.4,14.6 84.1,27.2 96.2,30.9 90.2,42.0 100.0,50.0 90.2,58.0 96.2,69.1 84.1,72.8 85.4,85.4 72.8,84.1 69.1,96.2 58.0,90.2 50.0,100.0 42.0,90.2 30.9,96.2 27.2,84.1 14.6,85.4 15.9,72.8 3.8,69.1 9.8,58.0 0.0,50.0 9.8,42.0 3.8,30.9 15.9,27.2 14.6,14.6 27.2,15.9 30.9,3.8 42.0,9.8";
+
+// A red starburst seal that says "WIN!", like a sale tag.
+function WinSeal({ className = "" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 100 100" className={`mc-seal ${className}`} aria-hidden="true">
+      <polygon points={STARBURST} fill="var(--color-ember)" stroke="var(--color-parchment)" strokeWidth="3" />
+      <circle cx="50" cy="50" r="35" fill="none" stroke="var(--color-parchment)" strokeWidth="2" strokeDasharray="3 3" />
+      <text
+        x="50"
+        y="59"
+        textAnchor="middle"
+        fontFamily="var(--font-oswald), 'Arial Black', Arial, sans-serif"
+        fontWeight="700"
+        fontSize="25"
+        fill="#ffffff"
+      >
+        WIN!
+      </text>
+    </svg>
+  );
+}
 
 export default function ManCampNav() {
   const pathname = usePathname();
@@ -41,25 +66,28 @@ export default function ManCampNav() {
           </span>
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-6 xl:gap-8" aria-label="Man Camp">
+        <nav className="hidden xl:flex items-center gap-8" aria-label="Man Camp">
           {links.map((l) => (
             <Link
               key={l.href}
               href={l.href}
-              className={`font-display text-lg font-medium tracking-[0.12em] uppercase transition-colors border-b-2 pb-1 ${
+              className={`relative font-display text-lg font-medium tracking-[0.12em] uppercase transition-colors border-b-2 pb-1 ${
+                l.seal ? "mr-7" : ""
+              } ${
                 isActive(l.href)
                   ? "text-ember-light border-ember"
                   : "text-parchment border-transparent hover:text-ember-light"
               }`}
             >
               {l.label}
+              {l.seal && <WinSeal className="absolute -top-6 -right-10 w-11 h-11" />}
             </Link>
           ))}
         </nav>
 
         <button
           type="button"
-          className="lg:hidden text-parchment p-2"
+          className="xl:hidden text-parchment p-2"
           aria-label={open ? "Close menu" : "Open menu"}
           aria-expanded={open}
           onClick={() => setOpen(!open)}
@@ -75,17 +103,18 @@ export default function ManCampNav() {
       </div>
 
       {open && (
-        <nav className="lg:hidden bg-pine border-t border-parchment/10 px-6 pb-6" aria-label="Man Camp mobile">
+        <nav className="xl:hidden bg-pine border-t border-parchment/10 px-6 pb-6" aria-label="Man Camp mobile">
           {links.map((l) => (
             <Link
               key={l.href}
               href={l.href}
               onClick={() => setOpen(false)}
-              className={`block py-3 font-display text-xl uppercase tracking-[0.12em] border-b border-parchment/10 ${
+              className={`flex items-center gap-3 py-3 font-display text-xl uppercase tracking-[0.12em] border-b border-parchment/10 ${
                 isActive(l.href) ? "text-ember-light" : "text-parchment"
               }`}
             >
               {l.label}
+              {l.seal && <WinSeal className="w-11 h-11 -my-2" />}
             </Link>
           ))}
         </nav>
