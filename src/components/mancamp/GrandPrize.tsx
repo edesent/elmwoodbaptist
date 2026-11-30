@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { PineMark } from "@/components/mancamp/Outdoor";
 
 // The Man Camp X giveaways. Update photos, names, and descriptions here.
