@@ -65,7 +65,7 @@ const MORE = [
   },
 ];
 
-function Feature({ children, light = false }: { children: React.ReactNode; light?: boolean }) {
+function Feature({ children, light = false }: { children: ReactNode; light?: boolean }) {
   return (
     <li className="flex items-start gap-3 text-lg leading-snug">
       <PineMark className={`w-5 h-5 shrink-0 mt-1 ${light ? "text-ember-light" : "text-ember"}`} />
