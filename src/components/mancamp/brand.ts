@@ -1,8 +1,16 @@
 // Man Camp brand settings shared across the Man Camp pages.
 
-// The Man Camp 10 logo, light version for dark backgrounds.
-// Left empty until the logo upload finishes; pages show a text title until then.
-export const LOGO_LIGHT = "/mancamp/mancamp-year-2-logo-x-grey-red-diamond.png";
+// Man Camp logos.
+//   LOGO_ORIGINAL: light lettering with the red diamond, made for dark backgrounds.
+//   LOGO_OPTION_2: black lettering and a big red X on a white background. The site
+//                  turns its white see through and its black lettering light (LOGO_RECOLOR).
+// To go back to the original logo: set LOGO_LIGHT = LOGO_ORIGINAL and LOGO_RECOLOR = false.
+export const LOGO_ORIGINAL = "/mancamp/mancamp-year-2-logo-x-grey-red-diamond.png";
+export const LOGO_OPTION_2 = "/mancamp/screenshot-2026-11-30-at-11-24-13-am.png";
+
+// The logo shown on the Man Camp pages (home page banner and footer).
+export const LOGO_LIGHT = LOGO_OPTION_2;
+export const LOGO_RECOLOR = true;
 
 // Man Camp X registration form on Tithe.ly.
 export const REGISTER_URL = "https://tithe.ly/event-registration/#/11615330";
