@@ -89,11 +89,11 @@ export function PreacherPhoto({ preacher, className = "" }: { preacher: Preacher
 // Home page section: both preachers side by side with a short bio.
 export function PreachersSection() {
   return (
-    <section id="preachers" className="py-20 bg-parchment mc-topo border-t-2 border-bark/10 scroll-mt-24">
+    <section id="preachers" className="py-20 bg-pine scroll-mt-24">
       <div className="max-w-6xl mx-auto px-6">
         <div className="text-center mb-12">
-          <p className="font-display text-base tracking-[0.3em] uppercase text-moss mb-3">Preaching the Word</p>
-          <h2 className="font-display text-5xl font-bold uppercase text-bark">The Preachers</h2>
+          <p className="font-display text-base tracking-[0.3em] uppercase text-ember-light mb-3">Preaching the Word</p>
+          <h2 className="font-display text-5xl font-bold uppercase text-parchment">The Preachers</h2>
         </div>
         <div className="grid md:grid-cols-2 gap-8">
           {PREACHERS.map((p) => (
