@@ -51,7 +51,7 @@ export default function ManCampNav() {
   // For a link to a spot on the home page (like Giveaways): if we are already on the
   // home page, scroll there smoothly without adding a "#" tag to the address, so a
   // refresh starts back at the top.
-  const handleClick = (href: string) => (e: React.MouseEvent) => {
+  const handleClick = (href: string) => (e: MouseEvent) => {
     setOpen(false);
     const hash = href.split("#")[1];
     if (!hash || !onHome) return;
