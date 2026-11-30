@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useState, type MouseEvent } from "react";
 // To go back to the diamond from the original logo, swap the X picture below for
 // <XDiamond className="w-16 h-auto" /> from "@/components/mancamp/Outdoor".
 
