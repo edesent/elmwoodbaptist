@@ -1,6 +1,8 @@
 import { PineMark } from "@/components/mancamp/Outdoor";
 
-// The Man Camp X Grand Prize. Update the photo, name, and description here.
+// The Man Camp X giveaways. Update photos, names, and descriptions here.
+
+// Grand Prize
 //   photo: the finished display picture of the prize (a tall picture, about 4 wide by 5 tall)
 const PRIZE = {
   photo: "/mancamp/man-camp-x-grand-prize-tikka-t3x-rifle.jpg",
@@ -20,6 +22,71 @@ const PRIZE = {
   ],
 };
 
+// Founder's Night giveaway
+const FOUNDERS = {
+  photo:
+    "https://assets.basspro.com/image/upload/b_rgb:FFFFFF,c_pad,dpr_1.0,f_auto,h_500,q_auto,w_800/c_pad,h_500,w_800/v1/ProductImages/450/master1_101746026_main?pgw=1",
+  name: "Savage Axis 2 Pro Midnight XP",
+  subtitle: "Bolt Action Rifle and Scope Combo",
+  intro:
+    "On Founder’s Night, when Pastor Josh Lehman, the man who started Man Camp, returns to preach, one man will take home this ready to hunt rifle and scope package.",
+  features: [
+    "Viridian 3-9x40mm scope included",
+    "User adjustable Savage AccuTrigger",
+    "Platinum Cerakote action",
+    "Spiral fluted, threaded barrel",
+    "Detachable 4 round magazine",
+    "TrueTimber Midnight camo stock with ambidextrous palm swells",
+    "Bass Pro Shops and Cabela’s exclusive model",
+  ],
+};
+
+// More giveaways (small cards). Add or remove entries here.
+//   photo: web address of the item's photo (a plain white background looks best)
+const MORE = [
+  {
+    photo:
+      "https://assets.basspro.com/image/upload/b_rgb:FFFFFF,c_pad,dpr_1.0,f_auto,h_500,q_auto,w_800/c_pad,h_500,w_800/v1/ProductImages/350/master1_100981304_main?pgw=1",
+    name: "Masterbuilt 30” Digital Electric Smoker",
+    text: "Set the time and temperature and let it work. 711 square inches of cooking space on four racks, digital controls up to 275°F, and a side wood chip loader, so you never have to open the door.",
+  },
+  {
+    photo:
+      "https://assets.basspro.com/image/upload/b_rgb:FFFFFF,c_pad,dpr_1.0,f_auto,h_500,q_auto,w_800/c_pad,h_500,w_800/v1/ProductImages/700/master1_102044011_main",
+    name: "Cabela’s Meat Processing Combo",
+    text: "Everything you need to take game from the field to the freezer: a #8 electric meat grinder, a 7.5” heavy duty food slicer, and a heavy duty vacuum sealer.",
+  },
+  {
+    photo:
+      "https://assets.basspro.com/image/upload/b_rgb:FFFFFF,c_pad,dpr_1.0,f_auto,h_500,q_auto,w_800/c_pad,h_500,w_800/v1/ProductImages/100/master1_101427954_main?pgw=1",
+    name: "Pflueger President Spinning Reel",
+    text: "Size 30. A longtime favorite of walleye and bass fishermen, with a light graphite body, 10 stainless steel bearings, and a braid ready aluminum spool.",
+  },
+];
+
+function Feature({ children, light = false }: { children: React.ReactNode; light?: boolean }) {
+  return (
+    <li className="flex items-start gap-3 text-lg leading-snug">
+      <PineMark className={`w-5 h-5 shrink-0 mt-1 ${light ? "text-ember-light" : "text-ember"}`} />
+      <span>{children}</span>
+    </li>
+  );
+}
+
+function SubHeading({ eyebrow, title }: { eyebrow: string; title: string }) {
+  return (
+    <div className="text-center mt-20 mb-10">
+      <div className="flex items-center justify-center gap-3 mb-4">
+        <span className="h-0.5 w-12 bg-bark/30" />
+        <PineMark className="w-7 h-7 text-moss" />
+        <span className="h-0.5 w-12 bg-bark/30" />
+      </div>
+      <p className="font-display text-base tracking-[0.3em] uppercase text-moss mb-2">{eyebrow}</p>
+      <h3 className="font-display text-4xl font-bold uppercase text-bark">{title}</h3>
+    </div>
+  );
+}
+
 export function GrandPrizeSection() {
   return (
     <section id="grand-prize" className="py-20 bg-parchment mc-topo border-t-2 border-bark/10 scroll-mt-24">
@@ -31,6 +98,7 @@ export function GrandPrizeSection() {
           <h2 className="font-display text-5xl font-bold uppercase text-bark">The Grand Prize Giveaway</h2>
         </div>
 
+        {/* Grand Prize */}
         <div className="bg-canvas rounded-sm border-2 border-bark/15 shadow-xl overflow-hidden grid lg:grid-cols-5">
           {/* The rifle on display: a finished picture with the dark backdrop, campfire glow, and X, plus the red Grand Prize tag. */}
           <div className="relative lg:col-span-3 bg-[#171f17] overflow-hidden aspect-square lg:aspect-auto lg:min-h-[36rem] border-b-4 lg:border-b-0 lg:border-r-4 border-ember">
@@ -56,14 +124,66 @@ export function GrandPrizeSection() {
 
             <ul className="mt-6 space-y-3">
               {PRIZE.features.map((f) => (
-                <li key={f} className="flex items-start gap-3 text-lg leading-snug">
-                  <PineMark className="w-5 h-5 text-ember shrink-0 mt-1" />
-                  <span>{f}</span>
-                </li>
+                <Feature key={f}>{f}</Feature>
               ))}
             </ul>
           </div>
         </div>
+
+        {/* Founder's Night */}
+        <SubHeading eyebrow="Founder&rsquo;s Night" title="The Founder&rsquo;s Night Giveaway" />
+        <div className="bg-pine text-canvas rounded-sm border-2 border-bark/15 shadow-xl overflow-hidden grid lg:grid-cols-5">
+          <div className="relative lg:col-span-3 bg-white flex items-center justify-center p-6 md:p-8 border-b-4 lg:border-b-0 lg:border-r-4 border-ember">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={FOUNDERS.photo}
+              alt={`${FOUNDERS.name} ${FOUNDERS.subtitle}`}
+              className="w-full h-auto object-contain"
+            />
+            <p className="absolute top-4 left-4 bg-ember text-parchment font-display text-sm uppercase tracking-[0.2em] px-3 py-1.5 rounded-sm shadow-md">
+              &#9670; Founder&rsquo;s Night
+            </p>
+          </div>
+          <div className="lg:col-span-2 p-8 md:p-10">
+            <h4 className="font-display text-3xl md:text-4xl font-bold uppercase tracking-[0.04em] text-parchment leading-tight">
+              {FOUNDERS.name}
+            </h4>
+            <p className="font-display text-lg uppercase tracking-[0.12em] text-ember-light mt-2">{FOUNDERS.subtitle}</p>
+            <p className="text-lg leading-relaxed mt-5">{FOUNDERS.intro}</p>
+            <ul className="mt-6 space-y-3">
+              {FOUNDERS.features.map((f) => (
+                <Feature key={f} light>
+                  {f}
+                </Feature>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        {/* More Giveaways */}
+        <SubHeading eyebrow="Throughout the Weekend" title="More Giveaways" />
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {MORE.map((g) => (
+            <div
+              key={g.name}
+              className="bg-canvas rounded-sm border-2 border-bark/15 shadow-md overflow-hidden flex flex-col"
+            >
+              <div className="bg-white aspect-[4/3] flex items-center justify-center p-4 border-b-4 border-ember">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={g.photo} alt={g.name} className="max-w-full max-h-full object-contain" />
+              </div>
+              <div className="p-6 flex-1">
+                <h4 className="font-display text-2xl font-bold uppercase tracking-[0.04em] text-bark leading-tight">
+                  {g.name}
+                </h4>
+                <p className="text-lg leading-relaxed mt-3">{g.text}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+        <p className="text-center font-display text-lg uppercase tracking-[0.15em] text-moss mt-10">
+          More giveaways may be announced before camp.
+        </p>
       </div>
     </section>
   );
