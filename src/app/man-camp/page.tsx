@@ -217,7 +217,7 @@ export default function ManCampHome() {
           </div>
         </div>
       </section>
-      <MountainRidge className="text-parchment bg-pine" />
+      <MountainRidge className="text-canvas bg-pine" />
 
       <CampMap />
 
