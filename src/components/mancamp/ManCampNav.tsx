@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { XDiamond } from "@/components/mancamp/Outdoor";
+// To go back to the diamond from the original logo, swap XMark for XDiamond (className "w-16 h-auto").
+import { XMark } from "@/components/mancamp/Outdoor";
 
 // seal: shows the red "WIN!" seal next to the link
 const links = [
