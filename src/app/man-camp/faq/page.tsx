@@ -69,7 +69,16 @@ export default function FaqPage() {
               className="group bg-canvas rounded-sm border-2 border-bark/15 border-l-8 border-l-pine open:border-l-ember p-6 shadow-sm"
             >
               <summary className="cursor-pointer list-none flex justify-between items-center gap-4">
-                <span className="font-display text-2xl font-semibold uppercase tracking-[0.05em] text-bark">{f.q}</span>
+                <span className="font-display text-2xl font-semibold uppercase tracking-[0.05em] text-bark">
+                  {f.red && f.q.includes(` ${f.red} `) ? (
+                    <>
+                      {f.q.split(` ${f.red} `)[0]} <span className="text-ember">{f.red}</span>{" "}
+                      {f.q.split(` ${f.red} `).slice(1).join(` ${f.red} `)}
+                    </>
+                  ) : (
+                    f.q
+                  )}
+                </span>
                 <span className="font-display text-ember text-4xl leading-none group-open:rotate-45 transition-transform">+</span>
               </summary>
               <p className="text-lg leading-relaxed mt-4">{f.a}</p>
