@@ -127,7 +127,7 @@ export default function ManCampNav() {
             <Link
               key={l.href}
               href={l.href}
-              onClick={() => setOpen(false)}
+              onClick={handleClick(l.href)}
               className={`flex items-center gap-3 py-3 font-display text-xl uppercase tracking-[0.12em] border-b border-parchment/10 ${
                 isActive(l.href) ? "text-ember-light" : "text-parchment"
               }`}
