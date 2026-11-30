@@ -46,6 +46,21 @@ export default function ManCampNav() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
 
+  const onHome = pathname === "/man-camp" || pathname === "/";
+
+  // For a link to a spot on the home page (like Giveaways): if we are already on the
+  // home page, scroll there smoothly without adding a "#" tag to the address, so a
+  // refresh starts back at the top.
+  const handleClick = (href: string) => (e: React.MouseEvent) => {
+    setOpen(false);
+    const hash = href.split("#")[1];
+    if (!hash || !onHome) return;
+    const target = document.getElementById(hash);
+    if (!target) return;
+    e.preventDefault();
+    target.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+
   const isActive = (href: string) => {
     // A link to a spot on a page (like Giveaways) is never shown as the current page.
     if (href.includes("#")) return false;
