@@ -1,10 +1,9 @@
 import { PineMark } from "@/components/mancamp/Outdoor";
 
 // The Man Camp X Grand Prize. Update the photo, name, and description here.
-//   photo: web address of the prize photo (a plain white background looks best)
+//   photo: the finished display picture of the prize (a tall picture, about 4 wide by 5 tall)
 const PRIZE = {
-  photo:
-    "https://assets.basspro.com/image/upload/b_rgb:FFFFFF,c_pad,dpr_1.0,f_auto,h_500,q_auto,w_800/c_pad,h_500,w_800/v1/ProductImages/450/master1_101745955_main?pgw=1",
+  photo: "/mancamp/man-camp-x-grand-prize-tikka-t3x-rifle.jpg",
   name: "Tikka T3x SuperLite",
   subtitle: ".300 Winchester Magnum • Threaded Barrel",
   intro:
