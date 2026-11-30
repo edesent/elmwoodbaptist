@@ -73,6 +73,11 @@ const MORE = [
     name: "Johnny Morris CarbonLite 2.0 Spinning Reel",
     text: "A light, durable reel from Bass Pro Shops with a carbon composite body, a double anodized aluminum spool, 7+1 bearings, and a quick 6.2:1 gear ratio.",
   },
+  {
+    photo: "/mancamp/screenshot-2026-11-30-at-8-32-41-am.png",
+    name: "52 Quart Hard Cooler",
+    text: "Keeps food and drinks cold for up to 6 days with 2.5 inches of foam insulation and a silicone lid seal. It holds about 45 to 50 cans and comes with a built in bottle opener, a cup holder on the lid, a dry goods basket, and a divider.",
+  },
 ];
 
 function Feature({ children, light = false }: { children: ReactNode; light?: boolean }) {
