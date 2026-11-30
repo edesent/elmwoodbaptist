@@ -71,6 +71,19 @@ export default function FaqPage() {
                 <span className="font-display text-ember text-4xl leading-none group-open:rotate-45 transition-transform">+</span>
               </summary>
               <p className="text-lg leading-relaxed mt-4">{f.a}</p>
+              {f.list && (
+                <ul className="mt-3 space-y-2">
+                  {f.list.map((item) => (
+                    <li key={item} className="flex items-start gap-3 text-lg leading-snug">
+                      <span className="text-ember font-bold mt-0.5" aria-hidden="true">
+                        &#10005;
+                      </span>
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+              {f.after && <p className="text-lg leading-relaxed mt-4">{f.after}</p>}
             </details>
           ))}
         </div>
