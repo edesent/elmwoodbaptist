@@ -40,6 +40,7 @@ const faqs: { q: string; a: string; list?: string[]; after?: string; red?: strin
   },
   {
     q: "What should I not bring?",
+    red: "not",
     a: "Please leave these at home:",
     list: [
       "Alcohol or drugs of any kind",
