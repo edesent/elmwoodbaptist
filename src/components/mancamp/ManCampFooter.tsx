@@ -9,8 +9,7 @@ export default function ManCampFooter() {
       <div className="max-w-6xl mx-auto px-6 py-14 grid gap-10 md:grid-cols-3">
         <div>
           {LOGO_LIGHT ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={LOGO_LIGHT} alt="Man Camp 10" className="w-full max-w-xs h-auto" />
+            <ManCampLogo alt="Man Camp X" className="w-full max-w-xs h-auto" />
           ) : (
             <div className="flex items-center gap-3">
               <PineMark className="w-9 h-9 text-ember" />
