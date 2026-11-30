@@ -140,14 +140,27 @@ export function GrandPrizeSection() {
         {/* Founder's Night */}
         <SubHeading eyebrow="Founder&rsquo;s Night" title="The Founder&rsquo;s Night Giveaway" />
         <div className="bg-pine text-canvas rounded-sm border-2 border-bark/15 shadow-xl overflow-hidden grid lg:grid-cols-5">
-          <div className="relative lg:col-span-3 bg-white flex items-center justify-center p-6 md:p-8 border-b-4 lg:border-b-0 lg:border-r-4 border-ember">
+          {/* The rifle on display: a warm spotlight on a dark forest backdrop. The photo's white
+              background blends away into the spotlight, so the rifle stands on its own. */}
+          <div className="relative isolate overflow-hidden lg:col-span-3 flex items-center justify-center aspect-[4/3] lg:aspect-auto lg:min-h-[32rem] border-b-4 lg:border-b-0 lg:border-r-4 border-ember">
+            <div className="absolute inset-0" style={{ background: SPOTLIGHT }} aria-hidden="true" />
+            <svg
+              viewBox="0 0 380 150"
+              className="absolute top-1/2 left-1/2 w-[86%] -translate-x-1/2 -translate-y-1/2 opacity-10"
+              aria-hidden="true"
+            >
+              <polygon points="190,4 376,75 190,146 4,75" fill="none" stroke="#f5f0e4" strokeWidth="3" />
+            </svg>
+            <div className="absolute bottom-0 inset-x-0">
+              <MountainRidge className="text-black/50" />
+            </div>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={FOUNDERS.photo}
               alt={`${FOUNDERS.name} ${FOUNDERS.subtitle}`}
-              className="w-full h-auto object-contain"
+              className="relative w-[92%] h-auto mix-blend-multiply"
             />
-            <p className="absolute top-4 left-4 bg-ember text-parchment font-display text-sm uppercase tracking-[0.2em] px-3 py-1.5 rounded-sm shadow-md">
+            <p className="absolute top-4 left-4 sm:top-6 sm:left-6 z-10 bg-ember text-parchment font-display text-sm sm:text-base uppercase tracking-[0.2em] px-4 py-2 rounded-sm shadow-lg">
               &#9670; Founder&rsquo;s Night
             </p>
           </div>
