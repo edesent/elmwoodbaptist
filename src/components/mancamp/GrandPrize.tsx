@@ -106,7 +106,7 @@ function SubHeading({ eyebrow, title }: { eyebrow: string; title: string }) {
 
 export function GrandPrizeSection() {
   return (
-    <section id="grand-prize" className="py-20 bg-parchment mc-topo border-t-2 border-bark/10 scroll-mt-24">
+    <section id="grand-prize" className="py-20 bg-parchment mc-topo scroll-mt-24">
       <div className="max-w-6xl mx-auto px-6">
         <div className="text-center mb-12">
           <p className="font-display text-base tracking-[0.3em] uppercase text-moss mb-3">
