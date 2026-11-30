@@ -73,11 +73,10 @@ export default function ManCampHome() {
           </p>
 
           {LOGO_LIGHT ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
-              src={LOGO_LIGHT}
-              alt="Man Camp 10: Forging Faithful Men for God's Glory, 1 Peter 1:7"
-              className="w-full max-w-2xl mx-auto h-auto drop-shadow-[0_6px_18px_rgba(0,0,0,0.55)]"
+            <ManCampLogo
+              alt="Man Camp X: Forging Faithful Men for God's Glory, 1 Peter 1:7"
+              className="w-full max-w-2xl mx-auto h-auto"
+              shadow="drop-shadow(0 6px 18px rgba(0,0,0,0.55))"
             />
           ) : (
             <>
