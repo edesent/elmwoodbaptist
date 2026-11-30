@@ -28,7 +28,7 @@ const faqs: { q: string; a: string; list?: string[]; after?: string; red?: strin
   },
   {
     q: "Can I split my payment?",
-    a: "Yes. Payments have been allowed to be split into more than one payment. Details will be listed when registration opens.",
+    a: "Yes, but only if you register early. Early registration lets you split your payment into more than one payment. Details will be listed when registration opens.",
   },
   {
     q: "Do I have to do the hike?",
