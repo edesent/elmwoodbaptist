@@ -8,7 +8,7 @@ const DIRECTIONS = `https://www.google.com/maps/dir/?api=1&destination=${LAT},${
 
 export default function CampMap() {
   return (
-    <section className="py-16 bg-parchment mc-topo">
+    <section className="py-16 bg-canvas mc-topo border-b-2 border-bark/10">
       <div className="max-w-6xl mx-auto px-6">
         <div className="text-center mb-10">
           <p className="font-display text-base tracking-[0.3em] uppercase text-moss mb-3">Getting There</p>
@@ -16,7 +16,7 @@ export default function CampMap() {
         </div>
 
         <div className="grid lg:grid-cols-3 gap-8 items-stretch">
-          <div className="lg:col-span-2 bg-canvas p-3 rounded-sm border-2 border-bark/15 shadow-lg">
+          <div className="lg:col-span-2 bg-parchment p-3 rounded-sm border-2 border-bark/15 shadow-lg">
             <iframe
               title="Map to Silver State Baptist Youth Camp"
               src={MAP_EMBED}
