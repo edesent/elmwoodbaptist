@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ManCampPageHero from "@/components/mancamp/ManCampPageHero";
+import PhotoGallery from "@/components/mancamp/PhotoGallery";
 
 export const metadata: Metadata = {
   title: "Photos",
