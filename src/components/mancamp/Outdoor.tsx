@@ -18,6 +18,32 @@ export function MountainRidge({ className = "text-pine" }: { className?: string 
   );
 }
 
+// The red diamond with the X from the Man Camp X logo, traced from the logo itself.
+// "className" sets the size (e.g. "w-16 h-auto").
+export function XDiamond({ className = "w-16 h-auto", title }: { className?: string; title?: string }) {
+  return (
+    <svg
+      viewBox="0 0 297 100"
+      className={className}
+      role={title ? "img" : undefined}
+      aria-label={title}
+      aria-hidden={title ? undefined : true}
+    >
+      <defs>
+        <clipPath id="mc-x-diamond">
+          <polygon points="148.5,0 297,50 148.5,100 0,50" />
+        </clipPath>
+      </defs>
+      <polygon points="148.5,0 297,50 148.5,100 0,50" fill="var(--color-ember)" />
+      <path
+        clipPath="url(#mc-x-diamond)"
+        fill="#eaebec"
+        d="M96.0 17.2 L129.0 48.5 L95.2 78.0 L93.2 82.8 L122.5 91.8 L123.8 86.2 L147.2 63.8 L172.0 87.2 L173.2 92.8 L206.8 81.5 L168.8 47.5 L200.5 17.0 L170.2 7.0 L169.0 12.5 L150.5 33.0 L131.8 13.5 L129.5 6.0 Z"
+      />
+    </svg>
+  );
+}
+
 // A simple pine tree mark.
 export function PineMark({ className = "w-8 h-8" }: { className?: string }) {
   return (
