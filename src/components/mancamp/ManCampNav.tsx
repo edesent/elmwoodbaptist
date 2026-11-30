@@ -71,9 +71,26 @@ export default function ManCampNav() {
     <header className="fixed top-0 inset-x-0 z-50 bg-pine border-b-4 border-ember">
       <div className="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
         <Link href="/man-camp" className="flex items-center gap-3 shrink-0" onClick={() => setOpen(false)}>
-          {/* The red X from the Man Camp X logo (the logo file itself). */}
+          {/* The red X from the Man Camp X logo (the logo file itself). Its black outline is
+              turned white so it shows on the dark green; the red stays the same. */}
+          <svg width="0" height="0" className="absolute" aria-hidden="true">
+            <filter id="mc-x-white" x="0" y="0" width="1" height="1" colorInterpolationFilters="sRGB">
+              <feColorMatrix
+                type="matrix"
+                values="-0.3450 0.1853 0.1597 0 1  -1.3679 0.7346 0.6333 0 1  -1.3186 0.7081 0.6105 0 1  0.2615 -0.7296 -0.6819 0 1.09"
+                result="recolored"
+              />
+              <feComposite in="recolored" in2="SourceGraphic" operator="in" />
+            </filter>
+          </svg>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/mancamp/man-camp-x.png" alt="" aria-hidden="true" className="h-12 w-auto" />
+          <img
+            src="/mancamp/man-camp-x-2.png"
+            alt=""
+            aria-hidden="true"
+            className="h-12 w-auto"
+            style={{ filter: "url(#mc-x-white)" }}
+          />
           <span className="flex flex-col leading-none">
             <span className="font-display text-3xl font-bold tracking-[0.1em] text-parchment uppercase">
               Man Camp
