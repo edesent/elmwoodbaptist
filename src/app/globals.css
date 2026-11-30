@@ -51,6 +51,18 @@
   --color-bark-light: #4d4034;  /* brown body text */
 }
 
+/* Man Camp: the "WIN!" seal on the Giveaways menu link gently wiggles to catch the eye. */
+@keyframes mc-seal-wiggle {
+  0%, 100% { transform: rotate(14deg) scale(1); }
+  50% { transform: rotate(4deg) scale(1.08); }
+}
+.mc-seal {
+  transform: rotate(14deg);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .mc-seal { animation: mc-seal-wiggle 2.4s ease-in-out infinite; }
+}
+
 /* Man Camp: faint topographic map lines */
 .mc-topo {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' viewBox='0 0 400 400'%3E%3Cg fill='none' stroke='%235b6b3a' stroke-opacity='0.18' stroke-width='1.5'%3E%3Cpath d='M-20 80 C60 40 120 120 200 90 S340 30 420 70'/%3E%3Cpath d='M-20 130 C70 90 130 170 210 140 S350 80 420 120'/%3E%3Cpath d='M-20 180 C80 140 140 220 220 190 S360 130 420 170'/%3E%3Cpath d='M-20 260 C60 230 150 300 230 270 S340 220 420 250'/%3E%3Cpath d='M-20 310 C70 280 160 350 240 320 S350 270 420 300'/%3E%3Cpath d='M-20 360 C80 330 170 400 250 370 S360 320 420 350'/%3E%3C/g%3E%3C/svg%3E");
