@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
+import { XDiamond } from "@/components/mancamp/Outdoor";
 
 const links = [
   { href: "/man-camp", label: "Home" },
