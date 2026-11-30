@@ -32,6 +32,7 @@ const FOUNDERS = {
   intro:
     "On Founder’s Night, when Pastor Josh Lehman, the man who started Man Camp, returns to preach, one man will take home this ready to hunt rifle and scope package.",
   features: [
+    "Chambered in .308 Winchester",
     "Viridian 3-9x40mm scope included",
     "User adjustable Savage AccuTrigger",
     "Platinum Cerakote action",
