@@ -169,7 +169,7 @@ export function GrandPrizeSection() {
 
         {/* More Giveaways */}
         <SubHeading eyebrow="Throughout the Weekend" title="More Giveaways" />
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid sm:grid-cols-2 gap-6 lg:gap-8">
           {MORE.map((g) => (
             <div
               key={g.name}
