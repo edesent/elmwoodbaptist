@@ -7,6 +7,7 @@ import { PreachersSection } from "@/components/mancamp/Preachers";
 import { GrandPrizeSection } from "@/components/mancamp/GrandPrize";
 import { LOGO_LIGHT, CAMP_DATES, CAMP_PLACE } from "@/components/mancamp/brand";
 import ManCampLogo from "@/components/mancamp/ManCampLogo";
+import ClearHash from "@/components/mancamp/ClearHash";
 
 export const metadata: Metadata = {
   title: { absolute: "Man Camp 10 | Elmwood Baptist Church" },
