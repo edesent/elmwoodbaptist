@@ -56,7 +56,9 @@ export default function ManCampNav() {
     <header className="fixed top-0 inset-x-0 z-50 bg-pine border-b-4 border-ember">
       <div className="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
         <Link href="/man-camp" className="flex items-center gap-3 shrink-0" onClick={() => setOpen(false)}>
-          <XMark className="h-12 w-auto" />
+          {/* The red X from the Man Camp X logo (the logo file itself). */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/mancamp/man-camp-x.png" alt="" aria-hidden="true" className="h-12 w-auto" />
           <span className="flex flex-col leading-none">
             <span className="font-display text-3xl font-bold tracking-[0.1em] text-parchment uppercase">
               Man Camp
