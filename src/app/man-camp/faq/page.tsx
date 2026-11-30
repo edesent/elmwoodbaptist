@@ -38,6 +38,17 @@ const faqs: { q: string; a: string; list?: string[]; after?: string }[] = [
     a: "Bring your Bible and see the packing list on the Schedule page for everything else you will need.",
   },
   {
+    q: "What should I not bring?",
+    a: "Please leave these at home:",
+    list: [
+      "Alcohol or drugs of any kind",
+      "Tobacco, vapes, dip, or chew",
+      "Firearms, fireworks, or other weapons",
+      "Pets",
+    ],
+    after: "If you are not sure about something, call the church office and ask before you come.",
+  },
+  {
     q: "Who do I call with questions?",
     a: "Call the church office at (303) 659-3818 and we will be glad to help.",
   },
