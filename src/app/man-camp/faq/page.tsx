@@ -7,7 +7,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/man-camp/faq" },
 };
 
-const faqs = [
+// list: an optional bulleted list shown under the answer
+const faqs: { q: string; a: string; list?: string[]; after?: string }[] = [
   {
     q: "What is Man Camp?",
     a: "Man Camp is the annual men\u2019s retreat of Elmwood Baptist Church. It is three days of bold preaching, real fellowship, and time in God\u2019s creation, built to strengthen men in their walk with God.",
