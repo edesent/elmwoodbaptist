@@ -175,8 +175,10 @@ export default function ManCampHome() {
         </div>
       </section>
 
-      {/* The Preachers */}
+      {/* The Preachers (dark section, so the light and dark sections take turns down the page) */}
+      <MountainRidge className="text-pine bg-parchment" />
       <PreachersSection />
+      <MountainRidge className="text-parchment bg-pine" />
 
       {/* Grand Prize Giveaway */}
       <GrandPrizeSection />
