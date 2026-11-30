@@ -60,7 +60,7 @@ export default function RegisterPage() {
             <h3 className="font-display text-3xl font-bold uppercase text-bark mb-4">Good to Know</h3>
             <ul className="space-y-3 text-lg">
               <li>Registering early has saved men 20% on bunkhouse rates.</li>
-              <li>Payments may be split into more than one payment.</li>
+              <li>Men who register early may split their payment into more than one payment.</li>
               <li>Private and semi-private rooms fill up first, so register early if you want one.</li>
             </ul>
           </div>
