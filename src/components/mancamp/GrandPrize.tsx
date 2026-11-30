@@ -38,7 +38,7 @@ export function GrandPrizeSection() {
             <img
               src={PRIZE.photo}
               alt={`${PRIZE.name} bolt action rifle in ${PRIZE.subtitle}`}
-              className="w-full h-auto object-contain scale-[1.15] lg:scale-[1.3]"
+              className="w-full h-auto object-contain scale-105"
             />
           </div>
 
