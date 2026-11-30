@@ -63,6 +63,12 @@ const MORE = [
     name: "Pflueger President Spinning Reel",
     text: "Size 30. A longtime favorite of walleye and bass fishermen, with a light graphite body, 10 stainless steel bearings, and a braid ready aluminum spool.",
   },
+  {
+    photo:
+      "https://assets.basspro.com/image/upload/b_rgb:FFFFFF,c_pad,dpr_1.0,f_auto,h_500,q_auto,w_800/c_pad,h_500,w_800/v1/ProductImages/100/master1_100273329_main?pgw=1",
+    name: "Johnny Morris CarbonLite 2.0 Spinning Reel",
+    text: "A light, durable reel from Bass Pro Shops with a carbon composite body, a double anodized aluminum spool, 7+1 bearings, and a quick 6.2:1 gear ratio.",
+  },
 ];
 
 function Feature({ children, light = false }: { children: ReactNode; light?: boolean }) {
