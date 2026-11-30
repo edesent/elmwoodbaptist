@@ -144,16 +144,25 @@ export function GrandPrizeSection() {
         {/* Founder's Night */}
         <SubHeading eyebrow="Founder&rsquo;s Night" title="The Founder&rsquo;s Night Giveaway" />
         <div className="bg-pine text-canvas rounded-sm border-2 border-bark/15 shadow-xl overflow-hidden grid lg:grid-cols-5">
-          {/* The rifle on display: a warm spotlight on a dark forest backdrop. The photo's white
-              background blends away into the spotlight, so the rifle stands on its own. */}
-          <div className="relative isolate overflow-hidden lg:col-span-3 flex items-center justify-center aspect-[4/3] lg:aspect-auto lg:min-h-[32rem] border-b-4 lg:border-b-0 lg:border-r-4 border-ember">
+          {/* The rifle on display: a warm spotlight on a dark forest backdrop with the red Man Camp
+              diamond. A filter turns the photo's white background see through, so the rifle stands on
+              its own in its true colors. The photo is enlarged because the store photo has wide margins. */}
+          <div className="relative isolate overflow-hidden lg:col-span-3 flex items-center justify-center aspect-square lg:aspect-auto lg:min-h-[40rem] border-b-4 lg:border-b-0 lg:border-r-4 border-ember">
+            <svg width="0" height="0" className="absolute" aria-hidden="true">
+              <filter id="mc-white-out" x="0" y="0" width="1" height="1" colorInterpolationFilters="sRGB">
+                <feColorMatrix
+                  type="matrix"
+                  values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -4.762 -4.762 -4.762 0 13.86"
+                />
+              </filter>
+            </svg>
             <div className="absolute inset-0" style={{ background: SPOTLIGHT }} aria-hidden="true" />
             <svg
               viewBox="0 0 380 150"
-              className="absolute top-1/2 left-1/2 w-[86%] -translate-x-1/2 -translate-y-1/2 opacity-10"
+              className="absolute top-1/2 left-1/2 w-[86%] -translate-x-1/2 -translate-y-1/2"
               aria-hidden="true"
             >
-              <polygon points="190,4 376,75 190,146 4,75" fill="none" stroke="#f5f0e4" strokeWidth="3" />
+              <polygon points="190,4 376,75 190,146 4,75" fill="var(--color-ember)" />
             </svg>
             <div className="absolute bottom-0 inset-x-0">
               <MountainRidge className="text-black/50" />
@@ -162,7 +171,8 @@ export function GrandPrizeSection() {
             <img
               src={FOUNDERS.photo}
               alt={`${FOUNDERS.name} ${FOUNDERS.subtitle}`}
-              className="relative w-[92%] h-auto mix-blend-multiply"
+              className="relative shrink-0 max-w-none w-[150%] h-auto drop-shadow-[0_18px_18px_rgba(0,0,0,0.45)]"
+              style={{ filter: "url(#mc-white-out)" }}
             />
             <p className="absolute top-4 left-4 sm:top-6 sm:left-6 z-10 bg-ember text-parchment font-display text-sm sm:text-base uppercase tracking-[0.2em] px-4 py-2 rounded-sm shadow-lg">
               &#9670; Founder&rsquo;s Night
