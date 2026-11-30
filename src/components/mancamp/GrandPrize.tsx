@@ -33,12 +33,13 @@ export function GrandPrizeSection() {
         </div>
 
         <div className="bg-canvas rounded-sm border-2 border-bark/15 shadow-xl overflow-hidden grid lg:grid-cols-5">
-          <div className="lg:col-span-3 bg-white flex items-center justify-center overflow-hidden border-b-4 lg:border-b-0 lg:border-r-4 border-ember">
+          {/* The store photo has wide white margins around the angled rifle, so it is zoomed in to let the rifle fill the panel. */}
+          <div className="lg:col-span-3 bg-white flex items-center justify-center overflow-hidden aspect-square lg:aspect-auto border-b-4 lg:border-b-0 lg:border-r-4 border-ember">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={PRIZE.photo}
               alt={`${PRIZE.name} bolt action rifle in ${PRIZE.subtitle}`}
-              className="w-full h-auto object-contain scale-105"
+              className="w-full h-auto object-contain scale-[1.45] lg:scale-[1.55]"
             />
           </div>
 
