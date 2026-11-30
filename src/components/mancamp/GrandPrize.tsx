@@ -42,6 +42,10 @@ const FOUNDERS = {
   ],
 };
 
+// Warm spotlight on a deep forest backdrop for the Founder's Night rifle.
+const SPOTLIGHT =
+  "radial-gradient(ellipse 72% 62% at 50% 50%, #f8efdc 0%, #ecdab6 22%, #c39b67 42%, #6a5537 58%, #2a2a1e 74%, #141c14 100%)";
+
 // More giveaways (small cards). Add or remove entries here.
 //   photo: web address of the item's photo (a plain white background looks best)
 const MORE = [
