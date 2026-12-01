@@ -3,6 +3,10 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SubpageHero from "@/components/SubpageHero";
 import { weeklyEvents, ministryEvents, type ChurchEvent } from "@/lib/events";
+import { SpecialEventCards } from "@/components/SpecialEvents";
+
+// Refresh the page every hour so special events come down after they pass.
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: "Church Calendar",
