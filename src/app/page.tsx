@@ -12,6 +12,9 @@ import PhotoGallery from "@/components/PhotoGallery";
 import MapAddress from "@/components/MapAddress";
 import Footer from "@/components/Footer";
 
+// Refresh the page every hour so special events come down after they pass.
+export const revalidate = 3600;
+
 const churchSchema = {
   "@context": "https://schema.org",
   "@type": "Church",
