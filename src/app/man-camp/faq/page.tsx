@@ -129,7 +129,7 @@ export default function FaqPage() {
                 </span>
                 <span className="font-display text-ember text-4xl leading-none group-open:rotate-45 transition-transform">+</span>
               </summary>
-              <p className="text-lg leading-relaxed mt-4">{f.a}</p>
+              <p className="text-lg leading-relaxed mt-4">{withPhoneLink(f.a)}</p>
               {f.list && (
                 <ul className="mt-3 space-y-2">
                   {f.list.map((item) => (
