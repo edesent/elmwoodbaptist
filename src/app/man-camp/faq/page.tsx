@@ -59,7 +59,7 @@ const faqs: {
   },
   {
     q: "Do I have to do the hike?",
-    a: "No. The hike is completely optional. Men who would rather not hike can take part in the annual competition instead.",
+    a: "No. The hike is completely optional, but we hope you will come. It leaves at 5:00 AM on Saturday. If you do not hike, get up at 7:00 AM, spend time in your Bible like the other mornings, and then join everyone for breakfast at 8:15.",
   },
   {
     q: "What should I bring?",
