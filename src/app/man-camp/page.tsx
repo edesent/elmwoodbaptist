@@ -78,11 +78,14 @@ export default function ManCampHome() {
           </p>
 
           {LOGO_LIGHT ? (
-            <ManCampLogo
-              alt="Man Camp X: Forging Faithful Men for God's Glory, 1 Peter 1:7"
-              className="w-full max-w-2xl mx-auto h-auto"
-              shadow="drop-shadow(0 6px 18px rgba(0,0,0,0.55))"
-            />
+            // The logo is the page's main heading, so search engines and screen readers know it.
+            <h1>
+              <ManCampLogo
+                alt="Man Camp X: Forging Faithful Men for God's Glory, 1 Peter 1:7"
+                className="w-full max-w-2xl mx-auto h-auto"
+                shadow="drop-shadow(0 6px 18px rgba(0,0,0,0.55))"
+              />
+            </h1>
           ) : (
             <>
               <h1 className="font-display text-7xl md:text-9xl font-bold text-parchment uppercase tracking-[0.04em] leading-none">
