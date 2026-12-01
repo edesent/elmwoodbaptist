@@ -142,7 +142,15 @@ export default function FaqPage() {
                   ))}
                 </ul>
               )}
-              {f.after && <p className="text-lg leading-relaxed mt-4">{f.after}</p>}
+              {f.after && <p className="text-lg leading-relaxed mt-4">{withPhoneLink(f.after)}</p>}
+              {f.link && (
+                <Link
+                  href={f.link.href}
+                  className="inline-block mt-4 font-display text-base uppercase tracking-[0.2em] text-ember hover:text-pine"
+                >
+                  {f.link.label} &rarr;
+                </Link>
+              )}
             </details>
           ))}
         </div>
