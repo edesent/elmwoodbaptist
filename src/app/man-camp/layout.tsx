@@ -22,6 +22,7 @@ export const metadata: Metadata = {
 export default function ManCampLayout({ children }: { children: React.ReactNode }) {
   return (
     <div className={`${oswald.variable} flex-1 flex flex-col bg-parchment text-bark-light`}>
+      <ClearHash />
       <ManCampNav />
       <main className="flex-1 pt-20 text-lg">{children}</main>
       <ManCampFooter />
