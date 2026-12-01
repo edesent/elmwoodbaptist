@@ -67,9 +67,7 @@ export default function Home() {
         <Leaders />
         <ServiceTimes />
         <ChurchEvents />
-        <PraiseAndPie />
-        <FestivalOfLights />
-        <CandlelightService />
+        <SpecialEvents />
         <ScriptureBanner />
         <LatestSermon />
         <Give />
