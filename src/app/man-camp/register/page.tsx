@@ -70,17 +70,13 @@ export default function RegisterPage() {
 
           <div className="text-center mt-12">
             <p className="text-lg mb-2">Ready to save your spot on the mountain?</p>
-            <p className="font-display text-lg font-semibold uppercase tracking-[0.12em] text-ember mb-4">
-              Registration opens January 4, 2027
+            <p className="font-display text-lg font-semibold uppercase tracking-[0.12em] text-ember">
+              Registration opens {REGISTRATION_OPENS_LABEL}
             </p>
-            <a
-              href={REGISTER_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block font-display text-lg font-semibold uppercase tracking-[0.15em] px-9 py-4 rounded-sm border-2 border-ember bg-ember text-parchment hover:bg-pine hover:border-pine transition-colors"
-            >
-              Register for Man Camp X
-            </a>
+            <p className="font-display text-lg font-semibold uppercase tracking-[0.12em] text-bark mb-5">
+              Early registration ends {EARLY_DEADLINE_LABEL}
+            </p>
+            <RegisterButton />
           </div>
         </div>
       </section>
