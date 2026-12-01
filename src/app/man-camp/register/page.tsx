@@ -59,8 +59,11 @@ export default function RegisterPage() {
           <div className="bg-canvas rounded-sm p-8 border-2 border-bark/15 border-l-8 border-l-ember max-w-3xl mx-auto">
             <h3 className="font-display text-3xl font-bold uppercase text-bark mb-4">Good to Know</h3>
             <ul className="space-y-3 text-lg">
-              <li>Registering early has saved men 20% on bunkhouse rates.</li>
-              <li>Men who register early may split their payment into more than one payment.</li>
+              <li>
+                <strong className="text-bark">Early registration ends April 15, 2027.</strong> Last year,
+                registering early saved men $25 on a bunkhouse bed.
+              </li>
+              <li>Men who register by April 15 may split their payment into more than one payment.</li>
               <li>Private and semi-private rooms fill up first, so register early if you want one.</li>
             </ul>
           </div>
