@@ -63,6 +63,7 @@ const faqs: {
   {
     q: "What should I bring?",
     a: "Bring your KJV Bible. The full packing list is at the bottom of the Schedule page.",
+    link: { href: "/man-camp/schedule#packing-list", label: "See the packing list" },
   },
   {
     q: "What should I not bring?",
