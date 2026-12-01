@@ -141,7 +141,7 @@ export default function SchedulePage() {
         <div className="max-w-5xl mx-auto px-6">
           <p className="text-center text-lg mb-12 max-w-2xl mx-auto">
             Here is the full schedule for the Man Camp 10 weekend. Tap Morning, Afternoon, or Evening
-            to open or close that part of the day.
+            to close or reopen that part of the day. The packing list is at the bottom of the page.
           </p>
           <div className="grid md:grid-cols-3 gap-6 items-start">
             {days.map((d, i) => (
