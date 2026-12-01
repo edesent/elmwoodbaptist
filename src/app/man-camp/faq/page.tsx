@@ -84,6 +84,10 @@ const faqs: { q: string; a: string; list?: string[]; after?: string; red?: strin
     a: "Choose a private room in Allenhouse or a semi-private room in Evalena House. Those rooms have electrical outlets, which makes them a better fit for a CPAP machine or for men with a disability. They cost a bit more, but you will know you have the outlet you need.",
   },
   {
+    q: "Is there cell service or Wi-Fi at camp?",
+    a: "No. There is no cell service or Wi-Fi at camp. Load your directions before you leave town, and let your family know you will be out of reach for the weekend.",
+  },
+  {
     q: "Who do I call with questions?",
     a: "Call the church office at (303) 659-3818 and we will be glad to help.",
   },
