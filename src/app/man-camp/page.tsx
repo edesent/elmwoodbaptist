@@ -179,7 +179,7 @@ export default function ManCampHome() {
               <span className="block font-display text-base tracking-[0.25em] uppercase text-ember mt-3">1 Peter 1:7</span>
             </blockquote>
             <p className="text-lg mt-6">
-              Thank you to every man who came to Man Camp 9 this September, and to Evangelist Paul
+              Thank you to every man who came to Man Camp 9 in September 2026, and to Evangelist Paul
               Schwanke for preaching the Word.
             </p>
           </div>
