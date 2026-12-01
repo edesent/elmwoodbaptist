@@ -194,16 +194,51 @@ export default function SchedulePage() {
       </section>
       <MountainRidge className="text-parchment bg-pine" />
 
-      <section className="py-16 bg-parchment mc-topo">
-        <div className="max-w-3xl mx-auto px-6 text-center">
-          <p className="font-display text-base tracking-[0.3em] uppercase text-moss mb-3">Pack Your Gear</p>
-          <h2 className="font-display text-5xl font-bold uppercase text-bark mb-4">Things to Know Before You Go</h2>
-          <p className="text-lg leading-relaxed mb-8">
-            A packing list and a few important details about your stay at Silver State Baptist Camp.
-          </p>
-          <PdfPopupLink href="/mancamp/things-to-know-before-you-go.pdf" className={btn}>
-            View Packing List (PDF)
-          </PdfPopupLink>
+      <section id="packing-list" className="py-16 bg-parchment mc-topo scroll-mt-24">
+        <div className="max-w-5xl mx-auto px-6">
+          <div className="text-center mb-10">
+            <p className="font-display text-base tracking-[0.3em] uppercase text-moss mb-3">Pack Your Gear</p>
+            <h2 className="font-display text-5xl font-bold uppercase text-bark mb-4">Packing List</h2>
+            <p className="text-lg leading-relaxed max-w-2xl mx-auto">
+              Everything you need for the weekend at Silver State Baptist Youth Camp.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            {packing.map((group) => (
+              <div key={group.title} className="bg-canvas rounded-sm border-2 border-bark/15 shadow-md overflow-hidden">
+                <h3 className="bg-pine px-8 py-4 font-display text-2xl font-bold uppercase tracking-[0.08em] text-parchment">
+                  {group.title}
+                </h3>
+                <ul className="p-8 space-y-3">
+                  {group.items.map((item) => (
+                    <li key={item} className="flex items-start gap-3 text-lg leading-snug">
+                      <span
+                        className="mt-1 w-5 h-5 shrink-0 border-2 border-ember rounded-sm bg-parchment"
+                        aria-hidden="true"
+                      />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+
+          <div className="bg-canvas rounded-sm p-8 border-2 border-bark/15 border-l-8 border-l-ember mt-8">
+            <h3 className="font-display text-2xl font-bold uppercase text-bark mb-3">What to Wear</h3>
+            <p className="text-lg leading-relaxed">
+              Most men wear casual clothes to the morning and afternoon services. Some wear button ups
+              and khakis for the evening service. There is a lot of walking up and down hills at camp,
+              so bring good shoes.
+            </p>
+          </div>
+
+          <div className="text-center mt-10">
+            <PdfPopupLink href="/mancamp/things-to-know-before-you-go.pdf" className={btn}>
+              Printable Packing List (PDF)
+            </PdfPopupLink>
+          </div>
         </div>
       </section>
     </>
