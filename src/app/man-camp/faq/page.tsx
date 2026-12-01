@@ -52,6 +52,22 @@ const faqs: { q: string; a: string; list?: string[]; after?: string; red?: strin
     after: "If you are not sure about something, call the church office and ask before you come.",
   },
   {
+    q: "What should I wear?",
+    a: "Most men wear casual clothes, like flannel shirts, polos, button ups, and pants, to the morning and afternoon services. Some wear button ups and khakis for the evening service. Bring a jacket for the evenings and good shoes, since there is a lot of walking up and down hills.",
+  },
+  {
+    q: "Is the altitude something to think about?",
+    a: "Yes. The camp sits at almost 7,500 feet, so drink plenty of water throughout the weekend.",
+  },
+  {
+    q: "I have trouble walking. Is there help getting around?",
+    a: "Yes. There is a lot of walking up and down hills at camp, and golf cart rides are available for men who cannot walk the hills.",
+  },
+  {
+    q: "I use a CPAP machine. Which room should I choose?",
+    a: "Choose a private room in Allenhouse or a semi-private room in Evalena House. Those rooms have electrical outlets, which makes them a better fit for a CPAP machine or for men with a disability. They cost a bit more, but you will know you have the outlet you need.",
+  },
+  {
     q: "Who do I call with questions?",
     a: "Call the church office at (303) 659-3818 and we will be glad to help.",
   },
