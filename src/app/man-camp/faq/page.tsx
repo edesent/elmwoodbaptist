@@ -104,6 +104,23 @@ const faqs: {
   },
 ];
 
+const PHONE = "(303) 659-3818";
+
+// Turns the church phone number in an answer into a tap to call link.
+function withPhoneLink(text: string) {
+  if (!text.includes(PHONE)) return text;
+  const [before, ...rest] = text.split(PHONE);
+  return (
+    <>
+      {before}
+      <a href="tel:+13036593818" className="text-ember font-semibold underline underline-offset-2 whitespace-nowrap">
+        {PHONE}
+      </a>
+      {rest.join(PHONE)}
+    </>
+  );
+}
+
 export default function FaqPage() {
   return (
     <>
