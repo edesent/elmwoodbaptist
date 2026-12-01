@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import ManCampPageHero from "@/components/mancamp/ManCampPageHero";
 
 export const metadata: Metadata = {
