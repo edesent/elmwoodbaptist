@@ -3,6 +3,7 @@ import ManCampPageHero from "@/components/mancamp/ManCampPageHero";
 import { PineMark } from "@/components/mancamp/Outdoor";
 import { REGISTRATION_OPENS_LABEL, EARLY_DEADLINE_LABEL } from "@/components/mancamp/brand";
 import RegisterButton from "@/components/mancamp/RegisterButton";
+import RegistrationSubtitle from "@/components/mancamp/RegistrationSubtitle";
 
 export const metadata: Metadata = {
   title: "Register",
