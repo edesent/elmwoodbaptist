@@ -34,8 +34,8 @@ export default function CampMap() {
             </h3>
             <p className="font-display text-lg uppercase tracking-[0.12em] text-ember-light mt-2">Sedalia, Colorado</p>
             <p className="text-lg leading-relaxed mt-5">
-              The camp sits up in the mountains southwest of Sedalia. Cell service can be spotty on
-              mountain roads, so load your directions before you leave town.
+              The camp sits up in the mountains southwest of Sedalia. Cell service is spotty on the
+              mountain roads and there is none at camp, so load your directions before you leave town.
             </p>
             <a
               href={DIRECTIONS}
