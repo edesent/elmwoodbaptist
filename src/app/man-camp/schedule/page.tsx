@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import ManCampPageHero from "@/components/mancamp/ManCampPageHero";
 import PdfPopupLink from "@/components/PdfPopupLink";
 import { MountainRidge } from "@/components/mancamp/Outdoor";
+import AddToCalendar from "@/components/mancamp/AddToCalendar";
 
 export const metadata: Metadata = {
   title: "Schedule",
