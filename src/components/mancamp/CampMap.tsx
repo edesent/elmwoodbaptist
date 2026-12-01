@@ -8,7 +8,7 @@ const DIRECTIONS = `https://www.google.com/maps/dir/?api=1&destination=${LAT},${
 
 export default function CampMap() {
   return (
-    <section className="py-16 bg-canvas mc-topo border-b-2 border-bark/10">
+    <section id="map" className="py-16 bg-canvas mc-topo border-b-2 border-bark/10 scroll-mt-24">
       <div className="max-w-6xl mx-auto px-6">
         <div className="text-center mb-10">
           <p className="font-display text-base tracking-[0.3em] uppercase text-moss mb-3">Getting There</p>
