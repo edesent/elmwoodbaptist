@@ -9,7 +9,7 @@ export default function ManCampPageHero({
 }: {
   eyebrow?: string;
   title: string;
-  subtitle?: string;
+  subtitle?: ReactNode;
   image?: string;
 }) {
   return (
