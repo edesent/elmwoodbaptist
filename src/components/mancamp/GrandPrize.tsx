@@ -30,7 +30,7 @@ const FOUNDERS = {
   name: "Savage Axis 2 Pro Midnight XP",
   subtitle: ".308 Winchester • Rifle and Scope Combo",
   intro:
-    "On Founder’s Night, when Pastor Josh Lehman, the man who started Man Camp, returns to preach, one man will take home this ready to hunt rifle and scope package.",
+    "On Founder’s Night, when Pastor Josh Lehman, the man who started Man Camp, returns to preach, one man will win this ready to hunt rifle and scope package.",
   features: [
     "Chambered in .308 Winchester",
     "Viridian 3-9x40mm scope included",
