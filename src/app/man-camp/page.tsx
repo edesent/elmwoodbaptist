@@ -113,6 +113,10 @@ export default function ManCampHome() {
               The Weekend
             </Link>
           </div>
+
+          <div className="mt-8">
+            <AddToCalendar tone="dark" />
+          </div>
         </div>
         <MountainRidge className="relative text-parchment" />
       </header>
