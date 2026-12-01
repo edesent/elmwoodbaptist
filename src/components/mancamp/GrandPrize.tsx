@@ -98,9 +98,9 @@ function Feature({ children, light = false }: { children: ReactNode; light?: boo
   );
 }
 
-function SubHeading({ eyebrow, title }: { eyebrow: string; title: string }) {
+function SubHeading({ eyebrow, title, first = false }: { eyebrow: string; title: string; first?: boolean }) {
   return (
-    <div className="text-center mt-20 mb-10">
+    <div className={`text-center mb-10 ${first ? "mt-0" : "mt-20"}`}>
       <div className="flex items-center justify-center gap-3 mb-4">
         <span className="h-0.5 w-12 bg-bark/30" />
         <PineMark className="w-7 h-7 text-moss" />
