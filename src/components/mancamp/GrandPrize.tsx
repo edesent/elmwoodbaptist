@@ -43,6 +43,11 @@ const FOUNDERS = {
   ],
 };
 
+// Giveaway rules shown under the giveaways. Add more rules here.
+const GIVEAWAY_RULES = [
+  "To win a rifle, you must be legally able to own a firearm. Colorado law requires each rifle to be transferred through a licensed firearms dealer after a background check.",
+];
+
 // Warm spotlight on a deep forest backdrop for the Founder's Night rifle.
 const SPOTLIGHT =
   "radial-gradient(ellipse 72% 62% at 50% 50%, #f8efdc 0%, #ecdab6 22%, #c39b67 42%, #6a5537 58%, #2a2a1e 74%, #141c14 100%)";
