@@ -28,7 +28,7 @@ const faqs: { q: string; a: string; list?: string[]; after?: string; red?: strin
   },
   {
     q: "Can I split my payment?",
-    a: "Yes, but only if you register early. Early registration lets you split your payment into more than one payment. Details will be listed when registration opens.",
+    a: "Yes, but only if you register early. Men who register by April 15, 2027 may split their payment into more than one payment. Details will be listed when registration opens on January 4.",
   },
   {
     q: "Do I have to do the hike?",
