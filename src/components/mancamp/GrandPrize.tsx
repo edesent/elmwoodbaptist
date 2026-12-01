@@ -10,7 +10,7 @@ const PRIZE = {
   name: "Tikka T3x SuperLite",
   subtitle: ".300 Winchester Magnum • Threaded Barrel",
   intro:
-    "To celebrate ten years on the mountain, one man will head home from Man Camp X with this rifle. Built in Finland, the Tikka T3x SuperLite is a light, accurate bolt action rifle made for long days in rough country, and in .300 Win Mag it has plenty of reach for elk, mule deer, and anything else the Colorado high country has to offer.",
+    "To celebrate ten years on the mountain, one man will win this rifle at Man Camp X. Built in Finland, the Tikka T3x SuperLite is a light, accurate bolt action rifle made for long days in rough country, and in .300 Win Mag it has plenty of reach for elk, mule deer, and anything else the Colorado high country has to offer.",
   features: [
     "Chambered in .300 Winchester Magnum",
     "Fluted stainless steel barrel, threaded 5/8”-24 for a muzzle brake or suppressor",
