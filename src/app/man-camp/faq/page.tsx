@@ -36,7 +36,7 @@ const faqs: { q: string; a: string; list?: string[]; after?: string; red?: strin
   },
   {
     q: "What should I bring?",
-    a: "Bring your Bible and see the packing list on the Schedule page for everything else you will need.",
+    a: "Bring your KJV Bible. The full packing list is at the bottom of the Schedule page.",
   },
   {
     q: "What should I not bring?",
