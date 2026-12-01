@@ -233,6 +233,16 @@ export function GrandPrizeSection() {
         <p className="text-center font-display text-lg uppercase tracking-[0.15em] text-moss mt-10">
           More giveaways may be announced before camp.
         </p>
+
+        {/* Giveaway rules */}
+        <div className="bg-canvas rounded-sm p-8 border-2 border-bark/15 border-l-8 border-l-ember max-w-3xl mx-auto mt-10">
+          <h3 className="font-display text-2xl font-bold uppercase text-bark mb-3">Giveaway Rules</h3>
+          <ul className="space-y-3 text-lg leading-relaxed">
+            {GIVEAWAY_RULES.map((rule) => (
+              <Feature key={rule}>{rule}</Feature>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );
