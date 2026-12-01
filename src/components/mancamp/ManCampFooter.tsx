@@ -34,10 +34,12 @@ export default function ManCampFooter() {
           </p>
           <ul className="space-y-2 text-lg">
             <li><Link href="/man-camp" className="hover:text-ember-light">Home</Link></li>
+            <li><Link href="/man-camp/preachers" className="hover:text-ember-light">Preachers</Link></li>
             <li><Link href="/man-camp/schedule" className="hover:text-ember-light">Schedule</Link></li>
             <li><Link href="/man-camp/register" className="hover:text-ember-light">Register</Link></li>
             <li><Link href="/man-camp/photos" className="hover:text-ember-light">Photos</Link></li>
             <li><Link href="/man-camp/faq" className="hover:text-ember-light">FAQ</Link></li>
+            <li><Link href="/man-camp#grand-prize" className="hover:text-ember-light">Giveaways</Link></li>
           </ul>
         </div>
 
