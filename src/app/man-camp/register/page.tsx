@@ -23,7 +23,6 @@ export default function RegisterPage() {
         eyebrow="Man Camp 10"
         title="Registration"
         subtitle="Registration for Man Camp 10 is not open yet. Here is what to expect when it does."
-        image="/mancamp/men.jpg"
       />
 
       <section className="py-16 bg-parchment mc-topo">
