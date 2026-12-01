@@ -48,7 +48,7 @@ const GIVEAWAY_RULES = [
   "Every registered man is entered in the drawing once.",
   "Earn more chances to win by taking part in the games each night.",
   "You must be present to win.",
-  "To win a rifle, you must be legally able to own a firearm. After camp, the winner will meet a Man Camp leader at a licensed firearms dealer to transfer the rifle. Colorado law requires a background check and a waiting period of at least 3 days before the winner can take the rifle home.",
+  "To win a rifle, you must be legally able to own a firearm. After camp, the winner will meet a Man Camp leader at a licensed firearms dealer to transfer the rifle, and the Man Camp leader will cover all transfer and background check fees. Colorado law requires a background check and a waiting period of at least 3 days before the winner can take the rifle home.",
 ];
 
 // Warm spotlight on a deep forest backdrop for the Founder's Night rifle.
