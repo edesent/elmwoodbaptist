@@ -43,6 +43,10 @@ const faqs: { q: string; a: string; list?: string[]; after?: string; red?: strin
     a: "Yes, but only if you register early. Men who register by April 15, 2027 may split their payment into more than one payment. Details will be listed when registration opens on January 4.",
   },
   {
+    q: "Can I get a refund?",
+    a: "Refunds are issued at the discretion of Man Camp leadership. Call the church office at (303) 659-3818 to ask.",
+  },
+  {
     q: "Do I have to do the hike?",
     a: "No. The hike is completely optional. Men who would rather not hike can take part in the annual competition instead.",
   },
