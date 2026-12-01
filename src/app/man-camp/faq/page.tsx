@@ -77,7 +77,7 @@ const faqs: {
     list: [
       "Alcohol or drugs of any kind",
       "Tobacco, vapes, dip, or chew",
-      "Firearms, fireworks, or other weapons",
+      "Fireworks",
       "ATVs, side by sides, dirt bikes, or any other off road vehicles",
       "Pets",
     ],
