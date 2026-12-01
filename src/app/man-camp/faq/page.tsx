@@ -46,6 +46,7 @@ const faqs: { q: string; a: string; list?: string[]; after?: string; red?: strin
       "Alcohol or drugs of any kind",
       "Tobacco, vapes, dip, or chew",
       "Firearms, fireworks, or other weapons",
+      "ATVs, side by sides, dirt bikes, or any other off road vehicles",
       "Pets",
     ],
     after: "If you are not sure about something, call the church office and ask before you come.",
