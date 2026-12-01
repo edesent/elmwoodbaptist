@@ -61,6 +61,35 @@ const days: { day: string; sections?: boolean; items: ScheduleItem[] }[] = [
   },
 ];
 
+// The packing list shown at the bottom of the page (from the Things to Know sheet).
+const packing = [
+  {
+    title: "Bedding and Gear",
+    items: [
+      "KJV Bible",
+      "Twin sheets for the bunkhouse",
+      "Queen sheets for Allenhouse and Evalena rooms",
+      "Sleeping bag or blankets",
+      "Pillow",
+      "Towels",
+      "Toiletries",
+      "Flip flops for the bunkhouse showers",
+      "Flashlight",
+      "Any medications you take",
+      "Water bottle (the camp is at almost 7,500 feet)",
+    ],
+  },
+  {
+    title: "Clothing",
+    items: [
+      "Casual clothes: flannel shirts, polos, button ups, and pants",
+      "A jacket for the evenings",
+      "Hiking shoes for the competition and the hike",
+      "Good walking shoes",
+    ],
+  },
+];
+
 type PartOfDay = "Morning" | "Afternoon" | "Evening";
 const PARTS: PartOfDay[] = ["Morning", "Afternoon", "Evening"];
 
