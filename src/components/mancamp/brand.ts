@@ -15,6 +15,13 @@ export const LOGO_RECOLOR = true;
 // Man Camp X registration form on Tithe.ly.
 export const REGISTER_URL = "https://tithe.ly/event-registration/#/11615330";
 
+// When registration opens (Mountain Time). Until then, the Register button shows
+// "Registration Opens January 4" and does not link anywhere; it switches on by itself.
+export const REGISTRATION_OPENS = "2027-01-04T00:00:00-07:00";
+export const REGISTRATION_OPENS_LABEL = "January 4, 2027";
+// Last day for the early rate and split payments.
+export const EARLY_DEADLINE_LABEL = "April 15, 2027";
+
 // Man Camp 10 begins Thursday, September 23, 2027 at 4:00 PM Mountain Time.
 export const CAMP_START = "2027-09-23T16:00:00-06:00";
 export const CAMP_DATES = "September 23\u201325, 2027";
