@@ -23,6 +23,18 @@ const faqs: { q: string; a: string; list?: string[]; after?: string; red?: strin
     a: "Thursday, September 23 through Saturday, September 25, 2027.",
   },
   {
+    q: "Is there a minimum age?",
+    a: "Yes. Man Camp is for men 16 and older. Fathers are welcome to bring sons who are 16 or older.",
+  },
+  {
+    q: "Can I come for only part of the weekend?",
+    a: "Yes. Call the church office at (303) 659-3818 to find out more.",
+  },
+  {
+    q: "What if I arrive after 4:00 PM on Thursday?",
+    a: "Check in begins at 4:00 PM on Thursday. If you arrive later, find a camp leader and get signed in.",
+  },
+  {
     q: "How much does it cost?",
     a: "Last year, bunkhouse beds were $125 with early registration or $150 regular, a semi-private double was $175, and a private room was $200. Pricing for Man Camp 10 will be posted when registration opens on January 4, 2027. Early registration ends April 15, 2027.",
   },
