@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Elmwood Baptist Church//Man Camp//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:man-camp-10-2027@elmwoodbaptist.org
+DTSTAMP:20261201T000000Z
+DTSTART:20270923T220000Z
+DTEND:20270925T183000Z
+SUMMARY:Man Camp 10
+LOCATION:Silver State Baptist Youth Camp\, Sedalia\, Colorado
+DESCRIPTION:Man Camp 10 at Silver State Baptist Youth Camp. Check in begins at 4:00 PM Thursday. The weekend ends with a sack lunch at 12:30 PM Saturday. Schedule\, packing list\, and details: https://mancamp.elmwoodbaptist.org
+URL:https://mancamp.elmwoodbaptist.org
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Man Camp 10 is one week away
+END:VALARM
+END:VEVENT
+END:VCALENDAR
