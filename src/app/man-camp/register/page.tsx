@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import ManCampPageHero from "@/components/mancamp/ManCampPageHero";
 import { PineMark } from "@/components/mancamp/Outdoor";
-import { REGISTER_URL } from "@/components/mancamp/brand";
+import { REGISTRATION_OPENS_LABEL, EARLY_DEADLINE_LABEL } from "@/components/mancamp/brand";
+import RegisterButton from "@/components/mancamp/RegisterButton";
 
 export const metadata: Metadata = {
   title: "Register",
