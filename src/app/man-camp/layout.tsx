@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Oswald } from "next/font/google";
 import ManCampNav from "@/components/mancamp/ManCampNav";
 import ManCampFooter from "@/components/mancamp/ManCampFooter";
+import ClearHash from "@/components/mancamp/ClearHash";
 
 const oswald = Oswald({
   variable: "--font-oswald",
