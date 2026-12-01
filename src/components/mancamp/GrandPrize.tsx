@@ -120,10 +120,11 @@ export function GrandPrizeSection() {
           <p className="font-display text-base tracking-[0.3em] uppercase text-moss mb-3">
             &#9670; Man Camp X &#9670;
           </p>
-          <h2 className="font-display text-5xl font-bold uppercase text-bark">The Grand Prize Giveaway</h2>
+          <h2 className="font-display text-5xl md:text-6xl font-bold uppercase text-bark">The Giveaways</h2>
         </div>
 
         {/* Grand Prize */}
+        <SubHeading eyebrow="Celebrating Ten Years" title="The Grand Prize" first />
         <div className="bg-canvas rounded-sm border-2 border-bark/15 shadow-xl overflow-hidden grid lg:grid-cols-5">
           {/* The rifle on display: a finished picture with the dark backdrop, campfire glow, and X, plus the red Grand Prize tag. */}
           <div className="relative lg:col-span-3 bg-[#171f17] overflow-hidden aspect-square lg:aspect-auto lg:min-h-[36rem] border-b-4 lg:border-b-0 lg:border-r-4 border-ember">
