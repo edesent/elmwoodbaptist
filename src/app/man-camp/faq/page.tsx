@@ -50,6 +50,10 @@ const faqs: {
     a: "Last year, bunkhouse beds were $125 with early registration or $150 regular, a semi-private double was $175, and a private room was $200. Pricing for Man Camp 10 will be posted when registration opens on January 4, 2027. Early registration ends April 15, 2027.",
   },
   {
+    q: "Are meals included?",
+    a: "Yes. All meals are included in the price, from the opening BBQ on Thursday evening through the sack lunch on Saturday.",
+  },
+  {
     q: "Can I split my payment?",
     a: "Yes, but only if you register early. Men who register by April 15, 2027 may split their payment into more than one payment. Details will be listed when registration opens on January 4.",
   },
