@@ -66,8 +66,6 @@ function Diamond({ label, className = "" }: { label: string; className?: string 
 export default function ManCampHome() {
   return (
     <>
-      <ClearHash />
-
       {/* Hero */}
       <header className="relative bg-pine overflow-hidden">
         <div className="absolute inset-0 bg-cover bg-center opacity-45" style={{ backgroundImage: `url("${HERO_PHOTO}")` }} />
