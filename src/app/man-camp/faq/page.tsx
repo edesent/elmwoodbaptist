@@ -26,6 +26,7 @@ const faqs: {
   {
     q: "Where is it held?",
     a: "Man Camp 10 will be held at Silver State Baptist Youth Camp in Sedalia, Colorado. There is a map and directions on the Man Camp home page.",
+    link: { href: "/man-camp#map", label: "See the map and directions" },
   },
   {
     q: "When is Man Camp 10?",
