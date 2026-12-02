@@ -233,9 +233,17 @@ export function GrandPrizeSection() {
                   : ""
               }`}
             >
-              <div className="bg-white aspect-[4/3] flex items-center justify-center p-4 border-b-4 border-ember">
+              <div
+                className={`aspect-[4/3] border-b-4 border-ember overflow-hidden ${
+                  g.cover ? "bg-bark" : "bg-white flex items-center justify-center p-4"
+                }`}
+              >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={g.photo} alt={g.name} className="max-w-full max-h-full object-contain" />
+                <img
+                  src={g.photo}
+                  alt={g.name}
+                  className={g.cover ? "w-full h-full object-cover" : "max-w-full max-h-full object-contain"}
+                />
               </div>
               <div className="p-6 flex-1">
                 <h4 className="font-display text-2xl font-bold uppercase tracking-[0.04em] text-bark leading-tight">
