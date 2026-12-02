@@ -57,7 +57,8 @@ const SPOTLIGHT =
 
 // More giveaways (small cards). Add or remove entries here.
 //   photo: web address of the item's photo (a plain white background looks best)
-const MORE = [
+//   cover: true for a photo with its own background, so it fills the whole picture area
+const MORE: { photo: string; name: string; text: string; cover?: boolean }[] = [
   {
     photo:
       "https://assets.basspro.com/image/upload/b_rgb:FFFFFF,c_pad,dpr_1.0,f_auto,h_500,q_auto,w_800/c_pad,h_500,w_800/v1/ProductImages/350/master1_100981304_main?pgw=1",
@@ -65,10 +66,21 @@ const MORE = [
     text: "Set the time and temperature and let it work. 711 square inches of cooking space on four racks, digital controls up to 275°F, and a side wood chip loader, so you never have to open the door.",
   },
   {
+    photo: "/mancamp/meat-package.png",
+    cover: true,
+    name: "$300 Beef Package",
+    text: "Fill your freezer with $300 worth of quality beef: thick, well marbled steaks for the grill and plenty more for the family table. Fire up the grill, call the family over, and eat like a man who just came home from Man Camp.",
+  },
+  {
     photo:
       "https://assets.basspro.com/image/upload/b_rgb:FFFFFF,c_pad,dpr_1.0,f_auto,h_500,q_auto,w_800/c_pad,h_500,w_800/v1/ProductImages/700/master1_102044011_main",
     name: "Cabela’s Meat Processing Combo",
     text: "Everything you need to take game from the field to the freezer: a #8 electric meat grinder, a 7.5” heavy duty food slicer, and a heavy duty vacuum sealer.",
+  },
+  {
+    photo: "/mancamp/screenshot-2026-11-30-at-8-32-41-am.png",
+    name: "52 Quart Hard Cooler",
+    text: "Keeps food and drinks cold for up to 6 days with 2.5 inches of foam insulation and a silicone lid seal. It holds about 45 to 50 cans and comes with a built in bottle opener, a cup holder on the lid, a dry goods basket, and a divider.",
   },
   {
     photo:
