@@ -194,13 +194,7 @@ export function GrandPrizeSection() {
             <div className="absolute bottom-0 inset-x-0">
               <MountainRidge className="text-black/50" />
             </div>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={FOUNDERS.photo}
-              alt={`${FOUNDERS.name} ${FOUNDERS.subtitle}`}
-              className="relative shrink-0 max-w-none w-[150%] h-auto"
-              style={{ filter: "url(#mc-white-out) drop-shadow(0 18px 18px rgba(0,0,0,0.45))" }}
-            />
+            <FoundersRifle alt={`${FOUNDERS.name} ${FOUNDERS.subtitle}`} />
             <p className="absolute top-4 left-4 sm:top-6 sm:left-6 z-10 bg-ember text-parchment font-display text-sm sm:text-base uppercase tracking-[0.2em] px-4 py-2 rounded-sm shadow-lg">
               &#9670; Founder&rsquo;s Night
             </p>
