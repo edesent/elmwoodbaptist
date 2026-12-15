@@ -47,7 +47,7 @@ const faqs: {
   },
   {
     q: "How much does it cost?",
-    a: "Last year, bunkhouse beds were $125 with early registration or $150 regular, a semi-private double was $175, and a private room was $200. Pricing for Man Camp 10 will be posted when registration opens on January 4, 2027. Early registration ends April 15, 2027.",
+    a: "We kept the same prices as Man Camp 9. Bunkhouse beds are $125 with early registration or $150 regular, a semi-private double is $175, and a private room is $200. Registration opens January 4, 2027, and early registration ends April 15, 2027.",
   },
   {
     q: "Are meals included?",
