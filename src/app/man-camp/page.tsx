@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     description: "Celebrating ten years of forging faithful men for God's glory. September 23\u201325, 2027.",
     url: "/man-camp",
     type: "website",
-    images: ["/mancamp/man-camp-webiste.jpg"],
+    // The sharing picture comes from opengraph-image.tsx in this folder.
   },
 };
 
