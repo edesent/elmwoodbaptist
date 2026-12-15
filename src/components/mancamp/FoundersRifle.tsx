@@ -1,5 +1,3 @@
-import { getImageProps } from "next/image";
-
 // The Founder's Night rifle, shown by itself with nothing behind it.
 // The picture has its own backdrop and tag, so OUTLINE (traced around the rifle, in the
 // picture's own pixels) keeps only the rifle. If PHOTO changes, OUTLINE has to be redone.
