@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import { MountainRidge, PineMark } from "@/components/mancamp/Outdoor";
+import FoundersRifle from "@/components/mancamp/FoundersRifle";
 
 // The Man Camp X giveaways. Update photos, names, and descriptions here.
 
