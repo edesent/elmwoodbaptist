@@ -31,10 +31,15 @@ export default function RegisterPage() {
           <div className="text-center mb-12">
             <p className="font-display text-base tracking-[0.3em] uppercase text-moss mb-3">Pick Your Bunk</p>
             <h2 className="font-display text-5xl font-bold uppercase text-bark">Room Options</h2>
-            <p className="text-lg mt-4 max-w-2xl mx-auto">
-              These were the rates for Man Camp 9 and are shown for reference. Pricing for next year
-              will be posted when registration opens.
-            </p>
+            <div className="mt-8 max-w-3xl mx-auto bg-ember text-parchment rounded-sm px-6 py-6 shadow-md">
+              <p className="font-display text-3xl md:text-4xl font-bold uppercase tracking-[0.06em] leading-tight">
+                Year 10. Same Price.
+              </p>
+              <p className="text-xl mt-3 leading-relaxed">
+                We are celebrating ten years of Man Camp, and we did not raise the price. Every room
+                at Man Camp X costs the same as it did at Man Camp 9.
+              </p>
+            </div>
           </div>
 
           <div className="grid sm:grid-cols-3 gap-6 mb-12">
