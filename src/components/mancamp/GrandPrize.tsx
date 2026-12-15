@@ -168,21 +168,8 @@ export function GrandPrizeSection() {
         <SubHeading eyebrow="Founder&rsquo;s Night" title="The Founder&rsquo;s Night Giveaway" />
         <div className="bg-pine text-canvas rounded-sm border-2 border-bark/15 shadow-xl overflow-hidden grid lg:grid-cols-5">
           {/* The rifle on display: a warm spotlight on a dark forest backdrop with the red Man Camp
-              diamond. A filter turns the photo's white background see through, so the rifle stands on
-              its own in its true colors. The photo is enlarged because the store photo has wide margins. */}
+              diamond. The rifle picture and its outline are in FoundersRifle.tsx. */}
           <div className="relative isolate overflow-hidden lg:col-span-3 flex items-center justify-center aspect-square lg:aspect-auto lg:min-h-[40rem] border-b-4 lg:border-b-0 lg:border-r-4 border-ember">
-            <svg width="0" height="0" className="absolute" aria-hidden="true">
-              <filter id="mc-white-out" x="0" y="0" width="1" height="1" colorInterpolationFilters="sRGB">
-                <feColorMatrix
-                  type="matrix"
-                  values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -4.762 -4.762 -4.762 0 13.86"
-                  result="cut"
-                />
-                {/* Trim a hair off the edge so no white outline is left around the rifle. */}
-                <feMorphology in="cut" operator="erode" radius="0.75" result="trimmed" />
-                <feComposite in="cut" in2="trimmed" operator="in" />
-              </filter>
-            </svg>
             <div className="absolute inset-0" style={{ background: SPOTLIGHT }} aria-hidden="true" />
             <svg
               viewBox="0 0 380 150"
