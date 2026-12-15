@@ -37,9 +37,6 @@ const OUTLINE =
   "565,699 568,695 606,656Z";
 
 export default function FoundersRifle({ alt }: { alt: string }) {
-  // Ask for a smaller, faster loading copy of the picture.
-  const { props } = getImageProps({ src: PHOTO, width: WIDTH, height: HEIGHT, alt });
-
   return (
     <svg
       viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
