@@ -50,7 +50,7 @@ export default function FoundersRifle({ alt }: { alt: string }) {
           <path d={OUTLINE} clipRule="evenodd" />
         </clipPath>
       </defs>
-      <image href={props.src} width={WIDTH} height={HEIGHT} clipPath="url(#mc-founders-rifle)" />
+      <image href={PHOTO} width={WIDTH} height={HEIGHT} clipPath="url(#mc-founders-rifle)" />
     </svg>
   );
 }
