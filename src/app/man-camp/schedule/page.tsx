@@ -37,7 +37,7 @@ const days: { day: string; sections?: boolean; items: ScheduleItem[] }[] = [
       { time: "8:15 AM", text: "Breakfast" },
       { time: "9:00 AM", text: "Morning session with Evangelist Paul Schwanke" },
       { time: "10:30 AM", text: "Break and transition" },
-      { time: "11:00 AM", text: "Prayer partner session" },
+      { time: "11:00 AM", text: "Legacy Session with Pastor Park Sutton" },
       { time: "12:30 PM", text: "Lunch" },
       { time: "1:30 PM", text: "5-Man Competition" },
       { time: "4:30 PM", text: "Return, rest, clean up, and free time" },
